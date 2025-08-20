@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jane Doe — Portfolio</title>
+    <meta name="description" content="Jane Doe — Frontend developer & designer. Portfolio, projects, experience, and contact." />
+    <!-- <link rel="icon" href="/favicon.ico" /> -->
+
+    <!-- SEO: OpenGraph / Twitter -->
+    <meta property="og:title" content="Jane Doe — Portfolio" />
+    <meta property="og:description" content="Frontend developer & designer. Portfolio, projects, experience, and contact." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1200&auto=format&fit=crop" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <style>
+      /* ---------- CSS Variables & Theme ---------- */
+      :root {
+        --bg: #0b1020;
+        --panel: #111831;
+        --text: #e8edf6;
+        --muted: #b8c0d9;
+        --brand: #6aa9ff;
+        --brand-2: #a78bfa;
+        --ring: rgba(106, 169, 255, 0.35);
+        --shadow: 0 10px 30px rgba(0,0,0,0.35);
+        --radius: 16px;
+      }
+      [data-theme="light"] {
+        --bg: #f7f8fc;
+        --panel: #ffffff;
+        --text: #0d1321;
+        --muted: #4b5563;
+        --brand: #2563eb;
+        --brand-2: #7c3aed;
+        --ring: rgba(37, 99, 235, 0.25);
+        --shadow: 0 10px 30px rgba(2,6,23,0.08);
+      }
+
+      /* ---------- Base ---------- */
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        color: var(--text);
+        background: radial-gradient(1200px 600px at 80% -100px, color-mix(in oklab, var(--brand) 25%, transparent), transparent), var(--bg);
+        line-height: 1.6;
+        letter-spacing: 0.2px;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: var(--brand); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .container { width: min(1100px, 92%); margin: 0 auto; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        gap: 10px; padding: 12px 18px; border-radius: 999px; font-weight:
